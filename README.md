@@ -13,7 +13,7 @@
 </div>
 
 > [!IMPORTANT]
-> 🚀 **Just released: [Valet Linux+ 2.2.0](https://github.com/FernandoEbert/valet-linux-plus/releases/tag/2.2.0)** — Laravel 13 support and interactive prompts.
+> 🚀 **Just released: [Valet Linux+ 2.4.0](https://github.com/FernandoEbert/valet-linux-plus/releases/tag/2.4.0)** — Laravel 13 support and interactive prompts.
 > A fast, lightweight PHP development environment for Linux (Nginx + DnsMasq, `*.test` domains, per-project PHP isolation), now with an optional **[Desktop app](https://github.com/FernandoEbert/valet-linux-plus-desktop)**.
 > `composer global require fernandoebert/valet-linux-plus` · [Documentation](https://valet-linux-plus.ebertsystem.com.br/)
 
