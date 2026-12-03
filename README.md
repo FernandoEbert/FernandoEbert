@@ -128,7 +128,7 @@ Ships as **`.deb`**, **`.rpm`** and **AppImage**, with signed automatic updates.
 
 | Repository | Stars | Description |
 |---|---|---|
-| [**linux-development-environment**](https://github.com/FernandoEbert/linux-development-environment) | <img src="https://img.shields.io/github/stars/FernandoEbert/linux-development-environment?style=flat-square&color=2E9BF2&label=%E2%AD%90" alt="Stars" /> | Starter kit for a Linux dev environment: installs PHP 8.1 → 8.5 side by side with Laravel extensions (Ubuntu 24.04+). |
+| [**linux-development-environment**](https://github.com/FernandoEbert/linux-development-environment) | <img src="https://img.shields.io/github/stars/FernandoEbert/linux-development-environment?style=flat-square&color=2E9BF2&label=%E2%AD%90" alt="Stars" /> | Starter kit for a Linux dev environment: installs PHP 8.1 → 8.6 side by side with Laravel extensions (Ubuntu 24.04+). |
 | [**avisaapp**](https://github.com/FernandoEbert/avisaapp) | <img src="https://img.shields.io/github/stars/FernandoEbert/avisaapp?style=flat-square&color=2E9BF2&label=%E2%AD%90" alt="Stars" /> | Component Avisa App, built in PHP. |
 | [**asaas-sdk**](https://github.com/FernandoEbert/asaas-sdk) | <img src="https://img.shields.io/github/stars/FernandoEbert/asaas-sdk?style=flat-square&color=2E9BF2&label=%E2%AD%90" alt="Stars" /> | Fork/contribution — SDK for the Asaas payment gateway. |
 | [**datalayer**](https://github.com/FernandoEbert/datalayer) | <img src="https://img.shields.io/github/stars/FernandoEbert/datalayer?style=flat-square&color=2E9BF2&label=%E2%AD%90" alt="Stars" /> | Fork — persistence abstraction layer over PDO with prepared statements. |
